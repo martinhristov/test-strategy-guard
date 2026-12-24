@@ -1,0 +1,29 @@
+{
+  "name": "test-strategy-guard-monorepo",
+  "private": true,
+  "type": "module",
+  "description": "Enforce your frontend testing strategy: test levels, isolation rules, required tests and combined coverage.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean",
+    "test": "npm run build && vitest run",
+    "test:watch": "vitest",
+    "check:examples": "npm run build && node packages/cli/dist/bin.js check --cwd examples/angular-app && node packages/cli/dist/bin.js check --cwd examples/react-lib"
+  },
+  "devDependencies": {
+    "@types/estree": "^1.0.6",
+    "@types/istanbul-lib-coverage": "^2.0.6",
+    "@types/node": "^20.17.0",
+    "@types/picomatch": "^3.0.1",
+    "eslint": "^9.14.0",
+    "typescript": "^5.6.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "@test-strategy-guard/core",
+  "version": "0.1.0",
+  "description": "Core model, config loader and policy engine for Test Strategy Guard, which enforces your frontend testing strategy.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "istanbul-lib-coverage": "^3.2.2",
+    "jiti": "^2.4.2",
+    "picomatch": "^4.0.2",
+    "tinyglobby": "^0.2.10"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0.0"
+  }
+}

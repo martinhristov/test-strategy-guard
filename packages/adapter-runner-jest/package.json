@@ -1,0 +1,25 @@
+{
+  "name": "@test-strategy-guard/adapter-runner-jest",
+  "version": "0.1.0",
+  "description": "Jest runner adapter for Test Strategy Guard: test listing and Jest projects generated from your test levels.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@test-strategy-guard/core": "^0.1.0",
+    "@test-strategy-guard/runtime": "^0.1.0"
+  }
+}

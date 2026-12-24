@@ -1,0 +1,16 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/runtime" },
+    { "path": "packages/cli" },
+    { "path": "packages/eslint-plugin" },
+    { "path": "packages/adapter-framework-angular" },
+    { "path": "packages/adapter-framework-react" },
+    { "path": "packages/adapter-runner-vitest" },
+    { "path": "packages/adapter-runner-jest" },
+    { "path": "packages/adapter-runner-playwright" },
+    { "path": "packages/preset-angular" },
+    { "path": "packages/preset-react" }
+  ]
+}

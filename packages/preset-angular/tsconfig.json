@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../core" },
+    { "path": "../adapter-framework-angular" },
+    { "path": "../adapter-runner-vitest" },
+    { "path": "../adapter-runner-jest" },
+    { "path": "../adapter-runner-playwright" }
+  ]
+}

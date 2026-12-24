@@ -1,0 +1,23 @@
+{
+  "name": "@test-strategy-guard/runtime",
+  "version": "0.1.0",
+  "description": "Runner-agnostic network guard for frontend tests that enforces each test level's network policy at runtime.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./setup/deny": "./dist/setup/deny.js",
+    "./setup/mock-only": "./dist/setup/mock-only.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

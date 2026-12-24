@@ -1,0 +1,46 @@
+{
+  "name": "test-strategy-guard",
+  "version": "0.1.0",
+  "description": "Enforce your frontend testing strategy: test levels, isolation rules, required tests and combined coverage. Framework- and workspace-agnostic.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "testing",
+    "frontend",
+    "frontend-testing",
+    "test-strategy",
+    "test-pyramid",
+    "coverage",
+    "conformance",
+    "vitest",
+    "jest",
+    "playwright",
+    "angular",
+    "react"
+  ],
+  "bin": {
+    "test-strategy-guard": "./dist/bin.js",
+    "tsg": "./dist/bin.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@test-strategy-guard/core": "^0.1.0",
+    "picocolors": "^1.1.1"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0.0"
+  }
+}
